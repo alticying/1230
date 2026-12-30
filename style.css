@@ -1,4 +1,4 @@
-:root { --accent: #13594d; --bg: #faf8f0; --ink: #222e27; --card: #fffdf8; --line: #cbcfc1; }
+:root { --accent: #1d4ed8; --bg: #faf8f0; --ink: #222e27; --card: #fffdf8; --line: #cbcfc1; }
 * { box-sizing: border-box; }
 body { margin:0; color:var(--ink); background:var(--bg); font: 1rem/1.7 system-ui,sans-serif; }
 header,main,footer { width:min(100% - 2.4rem,64rem); margin:auto; }
